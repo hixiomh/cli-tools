@@ -13,7 +13,7 @@
 				"cordova-plugin-camera": "4.1.0",
 				"bootstrap": "4.1.1",
 				"libnmap": "0.4.15",
-				"lodash": "4.17.11",
+				"lodash": "4.17.23",
 				"html-purify": "1.1.0"
 		},
 		"engines": {
